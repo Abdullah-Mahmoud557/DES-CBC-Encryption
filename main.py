@@ -8,4 +8,3 @@ iv = "AABB09182736CCDD"
 # Call the function
 result = cbc_encrypt(plaintext, key, iv)
 print(result)
-#
